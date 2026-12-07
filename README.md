@@ -160,4 +160,10 @@ The site displays the **Namibia Tourism Board Registered** badge linking to the 
 
 Copyright 2025-2026 Cluster Leaf Safaris. All rights reserved.
 
-Built by [Tangison](mailto:tangison@proton.me)
+---
+
+## Built by Tangison
+
+Website designed and built by [Tangison](https://tangison.com) — Tangison Studio, Windhoek, Namibia.
+
+**Website:** [tangison.com](https://tangison.com) · **Studio:** [studio.tangison.com](https://studio.tangison.com)
